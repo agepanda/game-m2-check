@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/m5_check_alpha.gd" id="1_alpha"]
+[ext_resource type="Script" path="res://scripts/m5_check_beta.gd" id="2_beta"]
+
+[node name="M5ParallelCheck" type="VBoxContainer"]
+
+[node name="AlphaLabel" type="Label" parent="."]
+layout_mode = 2
+script = ExtResource("1_alpha")
+
+[node name="BetaLabel" type="Label" parent="."]
+layout_mode = 2
+script = ExtResource("2_beta")
